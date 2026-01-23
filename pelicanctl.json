@@ -1,19 +1,19 @@
 {
-    "version": "0.2.5",
+    "version": "0.2.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v0.2.5/pelicanctl_Windows_x86_64.zip",
+            "url": "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v0.2.6/pelicanctl_Windows_x86_64.zip",
             "bin": [
                 "pelicanctl.exe"
             ],
-            "hash": "b3f545044033a35b2d48a66be775b9e2e137aee490491f47ff7b17ed609dfdd8"
+            "hash": "5744b4a66175765057a361e173c637101fc18391ef98cfc7ec22c00351d428d2"
         },
         "arm64": {
-            "url": "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v0.2.5/pelicanctl_Windows_arm64.zip",
+            "url": "https://github.com/Lost-Crafters-SMP/pelicanctl/releases/download/v0.2.6/pelicanctl_Windows_arm64.zip",
             "bin": [
                 "pelicanctl.exe"
             ],
-            "hash": "379d2b3c221d484073daadb372f90f856f0ddaa2a6da03d7d6a9b445bfb057a0"
+            "hash": "cf2394221eda5003e88470a256d8e72ba0d7545d3818e9297b84beee6d212da9"
         }
     },
     "homepage": "https://github.com/Lost-Crafters-SMP/pelicanctl",
